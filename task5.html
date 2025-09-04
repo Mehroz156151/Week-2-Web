@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+  <div class="wrap">
+    <div class="calc">
+      <div class="top-row">
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button id="clearBtn" class="small">C</button>
+          <button id="delBtn" class="small">⌫</button>
+          <button id="historyBtn" class="small">History</button>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="sciToggle">
+          <span class="slider"></span>
+          <span class="switch-label">Scientific</span>
+        </label>
+      </div>
+
+      <div class="display">
+        <div id="expression" class="expr">0</div>
+        <div id="result" class="result preview"></div>
+      </div>
+
+      <div class="keys">
+        <button class="key" data-value="(">(</button>
+        <button class="key" data-value=")">)</button>
+        <button class="key" data-value="%">%</button>
+        <button class="key op" data-value="÷">÷</button>
+
+        <button class="key" data-value="7">7</button>
+        <button class="key" data-value="8">8</button>
+        <button class="key" data-value="9">9</button>
+        <button class="key op" data-value="×">×</button>
+
+        <button class="key" data-value="4">4</button>
+        <button class="key" data-value="5">5</button>
+        <button class="key" data-value="6">6</button>
+        <button class="key op" data-value="-">−</button>
+
+        <button class="key" data-value="1">1</button>
+        <button class="key" data-value="2">2</button>
+        <button class="key" data-value="3">3</button>
+        <button class="key op" data-value="+">+</button>
+
+        <button class="key span2" data-value="0">0</button>
+        <button class="key" data-value=".">.</button>
+        <button class="key equal" id="equals" data-value="=">=</button>
+      </div>
+
+      <div class="sci-keys" id="sciKeys">
+        <button class="key fn" data-func="sin(">sin</button>
+        <button class="key fn" data-func="cos(">cos</button>
+        <button class="key fn" data-func="tan(">tan</button>
+        <button class="key fn" data-func="log(">log</button>
+        <button class="key fn" data-func="ln(">ln</button>
+        <button class="key fn" data-func="sqrt(">√</button>
+        <button class="key fn" data-func="^">xʸ</button>
+        <button class="key fn" data-func="**2">x²</button>
+        <button class="key fn" data-func="π">π</button>
+        <button class="key fn" data-func="e">e</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 📜 History Panel -->
+  <div id="historyPanel" class="history-panel">
+    <div class="history-header">
+      <span>Calculation History</span>
+      <button id="closeHistory">✖</button>
+    </div>
+    <div id="historyList" class="history-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

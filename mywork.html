@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Work</title>
+  <style>
+    :root {
+      --bg1: #0f2027;
+      --bg2: #203a43;
+      --bg3: #2c5364;
+      --accent: #1dd1a1;
+      --muted: #c8d6e5;
+      --hoverGlow: rgba(255,255,255,0.3);
+    }
+
+    * { box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+    html, body { margin:0; height:100%; background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3)); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; }
+
+    h1 { font-size:2.5em; margin-bottom: 1em; color: var(--accent); }
+
+    .btn {
+      display: block;
+      width: 280px;
+      margin: 12px auto;
+      padding: 18px;
+      font-size: 18px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 15px;
+      color: #fff;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      backdrop-filter: blur(5px);
+      transition: all 0.2s;
+    }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 0 25px var(--hoverGlow), 0 0 40px var(--hoverGlow) inset; }
+    .btn:active { transform: translateY(1px); box-shadow: 0 0 15px var(--hoverGlow) inset; }
+  </style>
+</head>
+<body>
+  <h1>My Work</h1>
+  <a href="task4.html" class="btn">Task 4: Product Launch Landing Page</a>
+  <a href="task5.html" class="btn">Task 5: Calculator</a>
+  <a href="task6.html" class="btn">Task 6: Form Validation</a>
+</body>
+</html>

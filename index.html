@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cortexis Internship - Week 2</title>
+  <style>
+    :root {
+      --bg1: #0f2027;
+      --bg2: #203a43;
+      --bg3: #2c5364;
+      --accent: #ff6b6b;
+      --muted: #c8d6e5;
+      --hoverGlow: rgba(255,255,255,0.3);
+    }
+
+    * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    html, body { margin:0; height:100%; background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3)); display:flex; justify-content:center; align-items:center; color:#fff; }
+
+    .container {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(20px);
+      padding: 60px 80px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+      max-width: 1000px;
+      width: 800px;
+      transition: transform 0.3s ease;
+    }
+    .container:hover { transform: scale(1.02); }
+
+    h1 {
+      font-size: 3em;
+      font-weight: 800;
+      color: var(--accent);
+      text-shadow: 0 2px 8px rgba(255,107,107,0.4);
+      margin-bottom: 0.3em;
+    }
+
+    h2 {
+      font-size: 1.5em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0.4em 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 16px 50px;
+      font-size: 17px;
+      font-weight: 700;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(255,107,107,0.4);
+      transition: all 0.3s ease;
+    }
+    .btn:hover { box-shadow: 0 0 25px var(--hoverGlow), 0 0 40px var(--hoverGlow) inset; transform: translateY(-3px); }
+    .btn:active { transform: translateY(1px); box-shadow: 0 0 15px var(--hoverGlow) inset; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome</h1>
+    <h2>Cortexis Internship</h2>
+    <h2>Week 2</h2>
+    <a href="mywork.html" class="btn">Enter</a>
+  </div>
+</body>
+</html>
